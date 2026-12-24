@@ -1,18 +1,18 @@
 {
   "fonte": "Câmara dos Deputados — Cota para Exercício da Atividade Parlamentar",
   "url_fonte": "https://www.camara.leg.br/cotas/Ano-2026.csv.zip",
-  "arquivo_fonte_modificado_em": "Wed, 23 Dec 2026 06:36:12 GMT",
+  "arquivo_fonte_modificado_em": "Thu, 24 Dec 2026 06:22:43 GMT",
   "ano": 2026,
-  "registros_origem": 184525,
-  "registros_agregados": 31517,
+  "registros_origem": 140015,
+  "registros_agregados": 26377,
   "contagens": {
-    "deputados": 582,
-    "categorias": 22,
-    "documentos": 184525
+    "deputados": 577,
+    "categorias": 19,
+    "documentos": 140015
   },
   "totais": {
-    "valor_documentos": 233937945.39,
-    "valor_glosado": 1397018.36,
-    "valor_liquido": -148820514.94
+    "valor_documentos": 193303031.7,
+    "valor_glosado": 1397611.7,
+    "valor_liquido": -191519163.34
   }
 }
